@@ -51,4 +51,4 @@ store-mart/
 
 ## Support
 
-For support and customization, contact: Alvin Mwakai (https://mwakai.com)
+For support and customization, contact: Alvin Mwakai (https://alvinmwakai.com)
